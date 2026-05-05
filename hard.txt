@@ -1,0 +1,5 @@
+forall x. (P(x) -> Q(x)) -> (forall x. P(x) -> forall x. Q(x))
+exists x. (P(x) & Q(x)) -> exists x. P(x)
+forall x. (P(x) & Q(x)) -> (forall x. P(x) & forall x. Q(x))
+forall x. (P(x) -> (Q(x) -> R(x))) -> (forall x. P(x) -> (forall x. Q(x) -> forall x. R(x)))
+((P(a) -> Q(a)) & (Q(a) -> R(a))) -> (P(a) -> R(a))

@@ -1,0 +1,16 @@
+Dataset,Formula,Result
+datasets/easy.txt,P(a) -> P(a),TRUE
+datasets/easy.txt,P(a) & Q(a) -> P(a),TRUE
+datasets/easy.txt,P(a) -> P(a) | Q(a),TRUE
+datasets/easy.txt,forall x. (P(x) -> P(x)),TRUE
+datasets/easy.txt,exists x. P(x) -> exists x. P(x),TRUE
+datasets/medium.txt,(P(a) & Q(a)) -> (Q(a) & P(a)),TRUE
+datasets/medium.txt,(P(a) -> Q(a)) -> ((Q(a) -> R(a)) -> (P(a) -> R(a))),TRUE
+datasets/medium.txt,forall x. (P(x) -> Q(x)) -> (P(a) -> Q(a)),FALSE
+datasets/medium.txt,exists x. P(x) -> exists y. P(y),TRUE
+datasets/medium.txt,"forall x. forall y. (R(x,y) -> R(x,y))",TRUE
+datasets/hard.txt,forall x. (P(x) -> Q(x)) -> (forall x. P(x) -> forall x. Q(x)),FALSE
+datasets/hard.txt,exists x. (P(x) & Q(x)) -> exists x. P(x),TRUE
+datasets/hard.txt,forall x. (P(x) & Q(x)) -> (forall x. P(x) & forall x. Q(x)),FALSE
+datasets/hard.txt,forall x. (P(x) -> (Q(x) -> R(x))) -> (forall x. P(x) -> (forall x. Q(x) -> forall x. R(x))),FALSE
+datasets/hard.txt,((P(a) -> Q(a)) & (Q(a) -> R(a))) -> (P(a) -> R(a)),TRUE
